@@ -188,7 +188,7 @@ jupyter notebook
 
 ## 👨‍💻 Author
 
-**Arjun** — Internship Project, 2026  
+**Anmol** — Internship Project, 2026  
 Built with ❤️ using Python & Scikit-Learn
 
 ---
